@@ -1,0 +1,11 @@
+server:
+  port: 8088
+
+bc:
+  api:
+    base-url: "http://mysandbox02:7048/BC/api/v2.0" # Example for Docker Sandbox
+    tenant-id: "default"
+    company-id: "9a3143c1-87eb-f011-9de8-7ced8db3d1a2" # Populated API ID
+    auth:
+      username: "default\\admin"
+      password: "Jy0WOJWuZDomtxl8jA4ecy14lN2OsbuK+nMIoD9Weqs=" # Replace with your Web Service Access Key
